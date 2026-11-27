@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlético Mineiro | Aqui é Galo</title><link rel="icon" href="assets/escudo.png"><link rel="stylesheet" href="style.css">
+<header id="inicio"><a class="marca" href="#inicio"><img src="assets/escudo.png" alt=""><span>ATLÉTICO <b>MINEIRO</b></span></a><nav aria-label="Navegação principal"><a href="#arena">Arena 3D</a><a href="#historia">História</a><a href="#conquistas">Conquistas</a><a href="#massa">A Massa</a></nav><a class="oficial" href="https://atletico.com.br/">Site oficial ↗</a></header>
+<main><section class="hero" aria-labelledby="titulo"><div class="foto"></div><div class="abertura"><div class="local"><i></i> BELO HORIZONTE, MG</div><h1 id="titulo">AQUI É<br>GALO<span>.</span></h1><p>Desde 1908, o preto e o branco de Minas ganham voz na arquibancada.</p><a class="botao" href="#historia">Conheça o clube <span aria-hidden="true">↓</span></a></div><div class="legenda"><span aria-hidden="true">⌖</span> Arena MRV <small>Belo Horizonte</small></div></section>
+<div class="faixa" aria-hidden="true"><div>CLUBE ATLÉTICO MINEIRO <em>★</em> BELO HORIZONTE <em>★</em> DESDE 1908 <em>★</em> O GALO <em>★</em> CLUBE ATLÉTICO MINEIRO <em>★</em> BELO HORIZONTE <em>★</em> DESDE 1908</div></div>
+<section class="arena" id="arena" aria-labelledby="arena-titulo">
+<div class="arena-texto"><div class="rotulo">A casa do Galo</div><h2 id="arena-titulo">ARENA MRV</h2>
+<p>Explore a maquete em 3D e veja como as arquibancadas alvinegras envolvem o campo.</p>
+<small>Representação ilustrativa do estádio.</small></div>
+<div class="arena-vista"><canvas id="modelo" role="img" aria-label="Maquete tridimensional da Arena MRV, vista por cima e de lado"></canvas>
+<img hidden class="arena-fallback" src="assets/massa.jpg" alt="Vista interna da Arena MRV">
+<div class="arena-barra"><span class="arena-dica">Arraste para girar</span>
+<div hidden class="arena-controles"><button aria-label="Girar para a esquerda" data-turn="-1">↶</button><button aria-label="Girar para a direita" data-turn="1">↷</button></div></div></div>
+</section>
+<section class="papel" id="historia"><div class="cab"><div><div class="rotulo">Memória alvinegra</div><h2>NOSSA HISTÓRIA</h2></div><span class="rasgos" aria-hidden="true"></span></div>
+<div class="anos" aria-label="Escolha um ano"></div>
+<article class="memoria" aria-live="polite"><div><span id="ano"></span><h3 id="episodio"></h3><p id="resumo"></p></div><figure><img id="arquivo" alt=""><figcaption id="credito"></figcaption></figure></article></section>
+<section id="conquistas" class="trofeus"><div class="rotulo">Sala de troféus</div><h2>NO TOPO DO PÓDIO</h2><div class="vitorias"><article><strong>1971</strong><h3>Campeonato Brasileiro</h3><p>Dario marcou de cabeça contra o Botafogo e decidiu o título no Maracanã.</p></article><article><strong>2013</strong><h3>Libertadores da América</h3><p>O Galo devolveu o 2 a 0 do Olimpia e conquistou a América nos pênaltis, no Mineirão.</p></article><article><strong>2021</strong><h3>A dobradinha nacional</h3><p>Com Hulk no ataque, o Atlético levantou as taças do Brasileiro e da Copa do Brasil.</p></article></div></section>
+<section id="massa" class="torcida"><div><div class="rotulo">A torcida do Galo</div><h2>A MASSA</h2><p>Quando o time de 2013 precisava buscar o resultado, a arquibancada respondia com três palavras. O “Eu acredito!” virou o grito daquela Libertadores.</p></div></section></main>
+<footer><span>Clube Atlético Mineiro</span><small>Estudo visual independente · Fotos do acervo do Atlético</small><a href="#inicio">Voltar ao topo ↑</a></footer>
+<script src="assets/three.js"></script><script src="arena.js"></script><script src="historia.js"></script></html>
